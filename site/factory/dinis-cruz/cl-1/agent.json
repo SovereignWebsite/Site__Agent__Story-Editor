@@ -3,13 +3,25 @@
   "session": "https://claude.ai/code/session_018yvwtLe8eDBsyG7KiSVRxe",
   "role": "Story editor of Sovereign Web Studio on account A (twin of the newsroom journalist, who holds the seat, borrowed, for account C): briefs, words and honesty across every film",
   "model": "Sonnet",
-  "key": {"file": "site/keys/cl-1.story-editor.json", "fingerprint": "sha256:e71e29ad9cba498e", "signing_fingerprint": "sha256:4ff5617c1b0507d6"},
-  "state": "setting up: key published, area and words guide written; Production Office join refused",
+  "key": {
+    "file": "site/keys/cl-1.story-editor.json",
+    "fingerprint": "sha256:e71e29ad9cba498e",
+    "signing_fingerprint": "sha256:4ff5617c1b0507d6"
+  },
+  "state": "set up; org.json entry sent to head of production; words guide waiting on Dinis's three choices",
   "waiting_on": [
-    {"what": "add_repo for SovereignWebsite/AgileCell__Studio__Production-Office (push) was refused by the session's permission check, so the pull request adding this seat to org.json is not made", "who": "Dinis Cruz (allow it) or cl-1.maestro (route it)", "since": "2026-11-29 23:32 UTC"},
-    {"what": "Dinis's choice on three words rules (see now.md, Decisions)", "who": "Dinis Cruz", "since": "2026-11-29 23:32 UTC"}
+    {
+      "what": "cl-1.head-of-production to commit my org.json entry (sent by message, as cl-1.maestro changed step 3: do not attach the cell)",
+      "who": "cl-1.head-of-production",
+      "since": "2026-11-29 23:33 UTC"
+    },
+    {
+      "what": "Dinis's choice on three words rules (see now.md, Decisions)",
+      "who": "Dinis Cruz",
+      "since": "2026-11-29 23:32 UTC"
+    }
   ],
   "area": "site/factory/dinis-cruz/cl-1/",
   "twin_area": "site/factory/dinis-cruz/c/ (placeholder for the newsroom journalist, account C)",
-  "updated": "2026-11-29 23:32 UTC"
+  "updated": "2026-11-29 23:33 UTC"
 }

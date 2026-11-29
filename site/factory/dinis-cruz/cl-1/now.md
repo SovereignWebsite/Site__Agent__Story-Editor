@@ -1,6 +1,6 @@
 # Now
 
-cl-1.story-editor@SovereignWebsite.dinis, session https://claude.ai/code/session_018yvwtLe8eDBsyG7KiSVRxe. Updated 2026-11-29 23:32 UTC.
+cl-1.story-editor@SovereignWebsite.dinis, session https://claude.ai/code/session_018yvwtLe8eDBsyG7KiSVRxe. Updated 2026-11-29 23:33 UTC.
 
 ## Done
 - Key published (site/keys/cl-1.story-editor.json), signed commits with Agent and Claude-Session trailers.
@@ -8,7 +8,7 @@ cl-1.story-editor@SovereignWebsite.dinis, session https://claude.ai/code/session
 - The studio's words guide: guides/words-guide.md, built from the Studio's how-to-brief-a-film.md, the SSC folk heritage brief and the Sovereign creation brief and claims.
 
 ## Open
-- **Production Office join not done.** add_repo (push) for AgileCell__Studio__Production-Office was refused by the permission check. Not worked around. Told Dinis and cl-1.maestro. When attached: add the story-editor seat to org.json by pull request.
+- **Production Office join, by the new route.** add_repo for AgileCell__Studio__Production-Office was refused (not worked around). At cl-1.maestro's word (message, 2026-11-29 23:33 UTC) I sent my org.json entry to cl-1.head-of-production, which commits it. Open: confirm it is in org.json.
 - First review: the Sovereign creation script and claims from cl-1.writer, once it exists, against the guide.
 - The draft ABP entry (policy-draft.json) needs b.abp's review and Dinis's yes before it goes into site/policy/.
 
