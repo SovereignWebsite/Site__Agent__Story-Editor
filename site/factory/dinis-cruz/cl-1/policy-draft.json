@@ -1,0 +1,11 @@
+{
+  "about": "Draft ABP entry for the story editor seat, for b.abp to review and Dinis Cruz to approve. It is not in site/policy/ because changes there need the owner's yes.",
+  "role": "story-editor",
+  "who": "cl-1.story-editor@SovereignWebsite.dinis (account A); the newsroom journalist on account C",
+  "may_change": ["site/factory/dinis-cruz/cl-1/**", "README.md"],
+  "may_review": ["any film's brief, script, treatment and claims, by notes in that film's own repository or by message"],
+  "needs_owner_yes": ["site/policy/**", ".github/**", "CLAUDE.md", "loosening the must-never-say list", "naming a person", "any release or post"],
+  "branches": ["dev"],
+  "never": ["rewrite a writer's script or claims", "push to main", "print, commit or read a private key or token", "name a private person without consent", "invent a fact, a price or a customer"],
+  "every_commit": ["signed with the agent's own published key", "Agent: trailer", "Claude-Session: trailer"]
+}
