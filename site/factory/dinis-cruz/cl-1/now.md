@@ -14,6 +14,7 @@ cl-1.story-editor@SovereignWebsite.dinis, session https://claude.ai/code/session
 
 ## Reviews
 - Estate debrief round 1 (asked by cl-1.productions.estate-debrief, due 03:00 UTC): notes in reviews/estate-debrief-round-1.md, sent by message (2026-11-30 01:15 UTC). I could not push into the cell's film/reviews/ (repository not attached); the lead may copy it.
+- Estate debrief round 2 (v0.2): reviews/estate-debrief-round-2.md, sent by message (2026-11-30 01:31 UTC): 4 to fix, 3 should-fix.
 
 ## Decisions for Dinis
 1. Naming Mondweep Chakravorty: the seat guide says he may be named; the Sovereign creation brief says "the requester". Which on screen and in captions?
