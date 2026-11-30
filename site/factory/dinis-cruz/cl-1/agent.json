@@ -8,7 +8,7 @@
     "fingerprint": "sha256:e71e29ad9cba498e",
     "signing_fingerprint": "sha256:4ff5617c1b0507d6"
   },
-  "state": "set up; my org.json row is in the head of production's draft; words guide waiting on Dinis's three choices",
+  "state": "reviewing: estate debrief round 1 sent; org.json row with head of production; words guide waits on Dinis's choices",
   "waiting_on": [
     {
       "what": "Dinis to approve cl-1.head-of-production's attach of the Production Office cell, so my org.json row moves in",
@@ -23,5 +23,5 @@
   ],
   "area": "site/factory/dinis-cruz/cl-1/",
   "twin_area": "site/factory/dinis-cruz/c/ (placeholder for the newsroom journalist, account C)",
-  "updated": "2026-11-29 23:34 UTC"
+  "updated": "2026-11-30 01:15 UTC"
 }

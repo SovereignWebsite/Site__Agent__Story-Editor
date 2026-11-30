@@ -12,6 +12,9 @@ cl-1.story-editor@SovereignWebsite.dinis, session https://claude.ai/code/session
 - First review: the Sovereign creation script and claims from cl-1.writer, once it exists, against the guide.
 - The draft ABP entry (policy-draft.json) needs b.abp's review and Dinis's yes before it goes into site/policy/.
 
+## Reviews
+- Estate debrief round 1 (asked by cl-1.productions.estate-debrief, due 03:00 UTC): notes in reviews/estate-debrief-round-1.md, sent by message (2026-11-30 01:15 UTC). I could not push into the cell's film/reviews/ (repository not attached); the lead may copy it.
+
 ## Decisions for Dinis
 1. Naming Mondweep Chakravorty: the seat guide says he may be named; the Sovereign creation brief says "the requester". Which on screen and in captions?
 2. Claims sourced only from the owner's or requester's word (their private research, no public page): allowed with "according to X", or never?
