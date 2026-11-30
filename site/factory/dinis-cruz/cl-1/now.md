@@ -17,6 +17,7 @@ cl-1.story-editor@SovereignWebsite.dinis, session https://claude.ai/code/session
 - Estate debrief round 2 (v0.2): reviews/estate-debrief-round-2.md, sent by message (2026-11-30 01:31 UTC): 4 to fix, 3 should-fix.
 - Estate debrief v0.3 (2026-11-30 01:36 UTC): round 2 fixes verified in the templates and data v5 (10 films in 44 versions); cleared from the words side, with the standing caveat that cell files lag (How-We-Publish, SSC). I could not read the rendered v0.3 page.
 - Estate debrief round 3 (v0.4 per-ask cards): reviews/estate-debrief-round-3.md, sent by message (2026-11-30 01:45 UTC): 4 to fix, 5 should-fix. Rendered v0.4 not served to me.
+- Estate debrief v0.5 (2026-11-30 01:49 UTC): round 3 fixes verified in the analyst's data (Site__Agent__Data-Analyst a972f69). Not verified: the cell's own dev copy of the data and build template (still the 01:38Z version when I read) and the rendered v0.5. Cleared from the words side once those match.
 
 ## Decisions for Dinis
 1. Naming Mondweep Chakravorty: the seat guide says he may be named; the Sovereign creation brief says "the requester". Which on screen and in captions?
