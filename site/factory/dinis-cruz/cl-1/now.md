@@ -19,6 +19,7 @@ cl-1.story-editor@SovereignWebsite.dinis, session https://claude.ai/code/session
 - Estate debrief round 3 (v0.4 per-ask cards): reviews/estate-debrief-round-3.md, sent by message (2026-11-30 01:45 UTC): 4 to fix, 5 should-fix. Rendered v0.4 not served to me.
 - Estate debrief v0.5 (2026-11-30 01:49 UTC): round 3 fixes verified in the analyst's data (Site__Agent__Data-Analyst a972f69). Not verified: the cell's own dev copy of the data and build template (still the 01:38Z version when I read) and the rendered v0.5. Cleared from the words side once those match.
 - Office board B16 (2026-12-01 11:04 UTC): three treatment candidates after "Not one frame is an AI image" drafted in treatments/2026-12-01__not-one-frame-follow-ups.md, sent to cl-1.head-of-production for the creative director. Candidates only; waits on Dinis to pick. Needs from others: token usage record and a sourced energy range (candidate 1), a real hire and consent (2), a generated frame, its terms and Dinis's yes on SR-02 and SR-16 (3).
+- Office board B17 (2026-12-01 15:51 UTC): Padel plays v0.1 words read in reviews/padel-plays-v0.1-words.md, sent to cl-1.productions.padel-plays and cl-1.head-of-production: subtitles match the talks; 4 to fix, 3 should-fix. Live film not viewable from here (certificate error). Asked for the written form of Dinis's "AI label in the end credits" rule, which bears on my choice 3.
 
 ## Decisions for Dinis
 1. Naming Mondweep Chakravorty: the seat guide says he may be named; the Sovereign creation brief says "the requester". Which on screen and in captions?
