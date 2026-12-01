@@ -44,6 +44,7 @@ The Sovereign creation claims table (credit above) is the working model: it show
 - **Voice made by AI:** shown in frame and in the caption of every film with a synthetic voice, as the SSC and Sovereign creation briefs require. The label is plain, not hidden in credits.
 - **Made by AI agents, approved by people:** say it where the film shows how it was made. Name the agent role, not a person, as the maker.
 - **No imitation:** no AI-made music imitating traditional or sacred music; no synthetic voice made to sound like a named real person; performers are drawn as lights, not as people, as in the Studio's films.
+- **Credits-only, as one-film exceptions (recorded 1 Dec 2026, pending Dinis).** Dinis on Sovereign creation v0.9: "you don't need that 'voice made by AI' all the time (on credits it is ok)". The creative director's exceptions.md records each credits-only film as a one-film exception citing those words. Whether it applies to every film is **not decided**: it is open with Dinis (asked by the creative director on 30 Nov, put to him again through cl-1.conductor.studio on 1 Dec). Until he answers, the default above stands and a film that carries the label in its credits only is listed as an exception, with the quote, in its claims. An Estate debrief version of the words was cited by one film's brief; I have not seen its source, so it is not relied on here.
 - **Synthetic viewers** (the audience panel) are labelled as such wherever their reactions are quoted.
 - **Owner's recordings:** when Dinis records a version himself, it is his voice and says so; it is not labelled as AI.
 
@@ -78,7 +79,7 @@ Each film's brief adds its own exact lines, with who said them and whether they 
 ## 8. Choices for Dinis
 1. **Naming Mondweep Chakravorty on screen.** The seat guide says he may be named. The Sovereign creation brief says "the requester" unless he agrees. Recommendation: "the requester" on screen and in captions until he agrees in writing for that film; the name may appear in repository files.
 2. **Claims whose only source is private.** The SSC research draft is the requester's own and is not copied anywhere. Recommendation: such a claim is voiced only if a public source also supports it; otherwise it is dropped, or attributed ("according to the requester") with his written yes.
-3. **The AI label.** Recommendation: always in frame and in the caption, and never spoken aloud over the film's first two seconds (the cover rule). One brief asked not to say "synthetic voice" aloud; the label on screen satisfies honesty without that. Say if you want it spoken too.
+3. **The AI label.** Dinis has said credits are enough on one film (section 4); is that every film, or one film at a time? Recommendation: always in frame and in the caption, and never spoken aloud over the film's first two seconds (the cover rule). One brief asked not to say "synthetic voice" aloud; the label on screen satisfies honesty without that. Say if you want it spoken too.
 
 ## 9. The review, step by step
 1. The brief arrives. The story editor checks sections 2 and 7, and sends numbered notes tied to the heading.
