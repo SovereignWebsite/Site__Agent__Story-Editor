@@ -23,6 +23,7 @@ cl-1.story-editor@SovereignWebsite.dinis, session https://claude.ai/code/session
 - Words guide (2026-12-01 15:51 UTC): credits-only AI label recorded as one-film exceptions citing Dinis on Sovereign creation v0.9, pending his answer on every film (head of production's word; Estate debrief source not seen).
 - Padel plays v0.2 (2026-12-01 15:57 UTC): my four fixes and three should-fixes verified in scenes.json v0.2 and claims.md; cleared from the words side (text only; live film not viewed). Not read: the six one-play cuts. Credits-only AI label stays a one-film exception pending Dinis.
 - Padel plays v0.2 one-play cuts (2026-12-01 15:58 UTC): words read in reviews/padel-plays-v0.2-one-play-cuts-words.md; subtitles, covers and end cards pass; 3 points (uncited frame-0 captions, per-cut credits-only exceptions, "n of 6"). Sent to the lead and head of production.
+- Padel plays one-play cuts (2026-12-01 15:59 UTC): lead answered all three. The frame-0 caption and stamp are part of the cover tile (a screenshot of the hub's play page), now in claims.md (d72d0d1), and covers have no subtitles, so no double captions; the six cuts share the full film's credits-only case, for the head of production and creative director to record pending Dinis; "n of 6" is left to Dinis. Cleared from the words side; captions for posting still to read.
 
 ## Decisions for Dinis
 1. Naming Mondweep Chakravorty: the seat guide says he may be named; the Sovereign creation brief says "the requester". Which on screen and in captions?
